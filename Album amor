@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Nosso Amor</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#fff7f7;
+text-align:center;
+}
+
+header{
+background:#ff4d6d;
+color:white;
+padding:50px;
+}
+
+h1{
+font-size:40px;
+}
+
+.intro{
+max-width:800px;
+margin:auto;
+padding:30px;
+font-size:20px;
+line-height:1.6;
+}
+
+.album{
+max-width:900px;
+margin:auto;
+}
+
+.foto{
+margin:50px 20px;
+background:white;
+padding:20px;
+border-radius:10px;
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.foto img{
+width:100%;
+border-radius:10px;
+}
+
+.legenda{
+font-size:19px;
+margin-top:15px;
+color:#444;
+}
+
+.final{
+max-width:800px;
+margin:60px auto;
+font-size:22px;
+font-weight:bold;
+line-height:1.6;
+}
+
+.qrcode{
+margin-top:30px;
+}
+
+footer{
+margin-top:80px;
+padding:20px;
+background:#eee;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Para a Mulher Mais Especial da Minha Vida ❤️</h1>
+</header>
+
+<div class="intro">
+
+Desde que você entrou na minha vida, algo mudou dentro de mim.
+
+Você não trouxe apenas amor…  
+você trouxe paz, felicidade e aquela sensação única de que finalmente encontrei aquilo que meu coração sempre procurou.
+
+Seu jeito simples, seu sorriso, seu carinho e a forma como você cuida das pessoas fazem você ser alguém absolutamente especial.
+
+Você é uma mulher incrível, uma mãe maravilhosa e uma pessoa de coração gigante.
+
+Seu cheiro, seu jeito e sua presença aquecem o coração de todos ao redor.
+
+Ao seu lado tudo fica mais leve, mais bonito e mais marcante.
+
+</div>
+
+<div class="album">
+
+<div class="foto">
+<img src="foto1.jpg">
+<div class="legenda">
+Cada momento ao seu lado é uma lembrança que guarda paz e felicidade no meu coração.
+</div>
+</div>
+
+<div class="foto">
+<img src="foto2.jpg">
+<div class="legenda">
+Com você descobri que o amor verdadeiro é leve, sincero e cheio de alegria.
+</div>
+</div>
+
+<div class="foto">
+<img src="foto3.jpg">
+<div class="legenda">
+Seu brilho ilumina a vida de todos ao redor, assim como ilumina a minha todos os dias.
+</div>
+</div>
+
+<div class="foto">
+<img src="foto4.jpg">
+<div class="legenda">
+Uma mulher incrível, uma mãe maravilhosa e um coração gigante que espalha amor por onde passa.
+</div>
+</div>
+
+<div class="foto">
+<img src="foto5.jpg">
+<div class="legenda">
+Com você tudo fica mais bonito, mais marcante e cheio de significado.
+</div>
+</div>
+
+</div>
+
+<div class="final">
+
+Hoje eu tenho certeza de uma coisa:
+
+entre todas as coisas boas que a vida poderia me dar,  
+a melhor de todas foi colocar você no meu caminho.
+
+Sou imensamente feliz por ter você na minha vida.
+
+Obrigado por existir e por fazer meu mundo muito mais bonito.
+
+❤️
+
+</div>
+
+<div class="qrcode">
+
+<p>Escaneie para ver este álbum:</p>
+
+<img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=SEU_LINK_DO_SITE">
+
+</div>
+
+<footer>
+Feito com amor ❤️
+</footer>
+
+</body>
+</html>
